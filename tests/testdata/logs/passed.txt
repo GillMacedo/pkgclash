@@ -1,0 +1,4 @@
+ok  	example.com/clinic/booking	1.019s
+ok  	example.com/clinic/export	1.050s
+ok  	example.com/clinic/patients	0.320s
+?   	example.com/clinic/money	[no test files]

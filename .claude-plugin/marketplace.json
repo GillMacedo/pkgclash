@@ -1,0 +1,14 @@
+{
+  "name": "pkgclash-marketplace",
+  "description": "Marketplace for pkgclash, which finds the Go package whose tests break another package's tests under go test ./...",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "pkgclash",
+      "source": "./plugin",
+      "description": "Find which Go package's tests make another package's tests fail when go test ./... runs them at the same time, with a two-package reproduce command."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pkgclash",
+  "version": "0.1.0",
+  "description": "Find the Go package whose tests make another package's tests fail when go test ./... runs them at the same time: runs each package alone, runs them together, bisects to the clashing package, confirms it, and prints a two-package reproduce command.",
+  "author": {
+    "name": "Giulliano Macedo",
+    "url": "https://github.com/GillMacedo"
+  },
+  "homepage": "https://github.com/GillMacedo/pkgclash",
+  "repository": "https://github.com/GillMacedo/pkgclash",
+  "license": "MIT",
+  "keywords": ["go", "golang", "testing", "flaky-tests", "go-test", "parallel", "ci", "bisect"]
+}

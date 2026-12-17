@@ -1,0 +1,7 @@
+--- FAIL: TestA (0.00s)
+    a_test.go:3: boom
+FAIL
+FAIL	ex.com/fmt/a	0.001s
+ok  	ex.com/fmt/b	0.001s
+?   	ex.com/fmt/d	[no test files]
+FAIL

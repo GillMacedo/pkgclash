@@ -1,0 +1,12 @@
+# example.com/clinic/billing [example.com/clinic/billing.test]
+billing/broken.go:3:28: cannot use "x" (untyped string constant) as int value in return statement
+FAIL	example.com/clinic/billing [build failed]
+ok  	example.com/clinic/booking	1.022s
+ok  	example.com/clinic/export	1.040s
+?   	example.com/clinic/money	[no test files]
+ok  	example.com/clinic/patients	0.308s
+--- FAIL: TestMonthly (0.41s)
+    reports_test.go:15: mkdir ../export-work: file exists
+FAIL
+FAIL	example.com/clinic/reports	0.412s
+FAIL

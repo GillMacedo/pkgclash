@@ -1,0 +1,13 @@
+# example.com/clinic/reports
+reports/setup_test.go:5:2: no required module provides package example.com/clinic/nothere; to add it:
+	go get example.com/clinic/nothere
+FAIL	example.com/clinic/reports [setup failed]
+--- FAIL: TestCharge (0.00s)
+    billing_test.go:22: start gateway stub: listen tcp 127.0.0.1:47613: bind: address already in use
+FAIL
+FAIL	example.com/clinic/billing	0.412s
+ok  	example.com/clinic/booking	1.022s
+ok  	example.com/clinic/export	1.042s
+?   	example.com/clinic/money	[no test files]
+ok  	example.com/clinic/patients	0.318s
+FAIL

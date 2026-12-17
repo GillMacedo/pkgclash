@@ -1,0 +1,13 @@
+--- FAIL: TestCharge (0.00s)
+    billing_test.go:22: start gateway stub: listen tcp 127.0.0.1:47613: bind: address already in use
+FAIL
+FAIL	example.com/clinic/billing	0.407s
+ok  	example.com/clinic/booking	1.027s
+ok  	example.com/clinic/export	1.064s
+?   	example.com/clinic/money	[no test files]
+ok  	example.com/clinic/patients	0.319s
+--- FAIL: TestMonthly (0.40s)
+    reports_test.go:15: mkdir ../export-work: file exists
+FAIL
+FAIL	example.com/clinic/reports	0.408s
+FAIL

@@ -1,0 +1,53 @@
+{"Time":"2026-12-17T00:48:31.932813757Z","Action":"start","Package":"example.com/clinic/billing"}
+{"Time":"2026-12-17T00:48:31.933017632Z","Action":"start","Package":"example.com/clinic/booking"}
+{"Time":"2026-12-17T00:48:31.933028757Z","Action":"start","Package":"example.com/clinic/export"}
+{"Time":"2026-12-17T00:48:31.933048549Z","Action":"start","Package":"example.com/clinic/money"}
+{"Time":"2026-12-17T00:48:31.933057549Z","Action":"output","Package":"example.com/clinic/money","Output":"?   \texample.com/clinic/money\t[no test files]\n"}
+{"Time":"2026-12-17T00:48:31.933062715Z","Action":"skip","Package":"example.com/clinic/money","Elapsed":0}
+{"Time":"2026-12-17T00:48:31.933067299Z","Action":"start","Package":"example.com/clinic/patients"}
+{"Time":"2026-12-17T00:48:31.933072715Z","Action":"start","Package":"example.com/clinic/reports"}
+{"Time":"2026-12-17T00:48:31.935412715Z","Action":"run","Package":"example.com/clinic/export","Test":"TestWriteCSV"}
+{"Time":"2026-12-17T00:48:31.935425924Z","Action":"output","Package":"example.com/clinic/export","Test":"TestWriteCSV","Output":"=== RUN   TestWriteCSV\n"}
+{"Time":"2026-12-17T00:48:31.935457299Z","Action":"run","Package":"example.com/clinic/billing","Test":"TestLateFee"}
+{"Time":"2026-12-17T00:48:31.935439924Z","Action":"run","Package":"example.com/clinic/booking","Test":"TestReminderRetries"}
+{"Time":"2026-12-17T00:48:31.935459215Z","Action":"output","Package":"example.com/clinic/billing","Test":"TestLateFee","Output":"=== RUN   TestLateFee\n"}
+{"Time":"2026-12-17T00:48:31.93546309Z","Action":"output","Package":"example.com/clinic/booking","Test":"TestReminderRetries","Output":"=== RUN   TestReminderRetries\n"}
+{"Time":"2026-12-17T00:48:31.937021507Z","Action":"run","Package":"example.com/clinic/patients","Test":"TestName"}
+{"Time":"2026-12-17T00:48:31.937043799Z","Action":"output","Package":"example.com/clinic/patients","Test":"TestName","Output":"=== RUN   TestName\n"}
+{"Time":"2026-12-17T00:48:31.937328215Z","Action":"run","Package":"example.com/clinic/reports","Test":"TestMonthly"}
+{"Time":"2026-12-17T00:48:31.937335924Z","Action":"output","Package":"example.com/clinic/reports","Test":"TestMonthly","Output":"=== RUN   TestMonthly\n"}
+{"Time":"2026-12-17T00:48:32.249270466Z","Action":"output","Package":"example.com/clinic/patients","Test":"TestName","Output":"--- PASS: TestName (0.31s)\n"}
+{"Time":"2026-12-17T00:48:32.249405591Z","Action":"pass","Package":"example.com/clinic/patients","Test":"TestName","Elapsed":0.31}
+{"Time":"2026-12-17T00:48:32.249429882Z","Action":"run","Package":"example.com/clinic/patients","Test":"TestSave"}
+{"Time":"2026-12-17T00:48:32.249439174Z","Action":"output","Package":"example.com/clinic/patients","Test":"TestSave","Output":"=== RUN   TestSave\n"}
+{"Time":"2026-12-17T00:48:32.250553966Z","Action":"output","Package":"example.com/clinic/patients","Test":"TestSave","Output":"--- PASS: TestSave (0.00s)\n"}
+{"Time":"2026-12-17T00:48:32.250572007Z","Action":"pass","Package":"example.com/clinic/patients","Test":"TestSave","Elapsed":0}
+{"Time":"2026-12-17T00:48:32.250576632Z","Action":"output","Package":"example.com/clinic/patients","Output":"PASS\n"}
+{"Time":"2026-12-17T00:48:32.252036674Z","Action":"output","Package":"example.com/clinic/patients","Output":"ok  \texample.com/clinic/patients\t0.317s\n"}
+{"Time":"2026-12-17T00:48:32.252095174Z","Action":"pass","Package":"example.com/clinic/patients","Elapsed":0.319}
+{"Time":"2026-12-17T00:48:32.343985841Z","Action":"output","Package":"example.com/clinic/billing","Test":"TestLateFee","Output":"--- PASS: TestLateFee (0.41s)\n"}
+{"Time":"2026-12-17T00:48:32.344118341Z","Action":"pass","Package":"example.com/clinic/billing","Test":"TestLateFee","Elapsed":0.41}
+{"Time":"2026-12-17T00:48:32.344144549Z","Action":"run","Package":"example.com/clinic/billing","Test":"TestCharge"}
+{"Time":"2026-12-17T00:48:32.344153091Z","Action":"output","Package":"example.com/clinic/billing","Test":"TestCharge","Output":"=== RUN   TestCharge\n"}
+{"Time":"2026-12-17T00:48:32.344187716Z","Action":"output","Package":"example.com/clinic/reports","Test":"TestMonthly","Output":"    reports_test.go:15: mkdir ../export-work: file exists\n"}
+{"Time":"2026-12-17T00:48:32.344206716Z","Action":"output","Package":"example.com/clinic/reports","Test":"TestMonthly","Output":"--- FAIL: TestMonthly (0.41s)\n"}
+{"Time":"2026-12-17T00:48:32.344213549Z","Action":"fail","Package":"example.com/clinic/reports","Test":"TestMonthly","Elapsed":0.41}
+{"Time":"2026-12-17T00:48:32.344219591Z","Action":"output","Package":"example.com/clinic/reports","Output":"FAIL\n"}
+{"Time":"2026-12-17T00:48:32.345118257Z","Action":"output","Package":"example.com/clinic/billing","Test":"TestCharge","Output":"    billing_test.go:22: start gateway stub: listen tcp 127.0.0.1:47613: bind: address already in use\n"}
+{"Time":"2026-12-17T00:48:32.345159507Z","Action":"output","Package":"example.com/clinic/billing","Test":"TestCharge","Output":"--- FAIL: TestCharge (0.00s)\n"}
+{"Time":"2026-12-17T00:48:32.345170549Z","Action":"fail","Package":"example.com/clinic/billing","Test":"TestCharge","Elapsed":0}
+{"Time":"2026-12-17T00:48:32.345180466Z","Action":"output","Package":"example.com/clinic/billing","Output":"FAIL\n"}
+{"Time":"2026-12-17T00:48:32.345839799Z","Action":"output","Package":"example.com/clinic/reports","Output":"FAIL\texample.com/clinic/reports\t0.409s\n"}
+{"Time":"2026-12-17T00:48:32.345883507Z","Action":"fail","Package":"example.com/clinic/reports","Elapsed":0.413}
+{"Time":"2026-12-17T00:48:32.346736966Z","Action":"output","Package":"example.com/clinic/billing","Output":"FAIL\texample.com/clinic/billing\t0.414s\n"}
+{"Time":"2026-12-17T00:48:32.346772341Z","Action":"fail","Package":"example.com/clinic/billing","Elapsed":0.414}
+{"Time":"2026-12-17T00:48:32.957898966Z","Action":"output","Package":"example.com/clinic/booking","Test":"TestReminderRetries","Output":"--- PASS: TestReminderRetries (1.02s)\n"}
+{"Time":"2026-12-17T00:48:32.958031133Z","Action":"pass","Package":"example.com/clinic/booking","Test":"TestReminderRetries","Elapsed":1.02}
+{"Time":"2026-12-17T00:48:32.958067924Z","Action":"output","Package":"example.com/clinic/booking","Output":"PASS\n"}
+{"Time":"2026-12-17T00:48:32.960403091Z","Action":"output","Package":"example.com/clinic/booking","Output":"ok  \texample.com/clinic/booking\t1.027s\n"}
+{"Time":"2026-12-17T00:48:32.960454883Z","Action":"pass","Package":"example.com/clinic/booking","Elapsed":1.027}
+{"Time":"2026-12-17T00:48:32.989171924Z","Action":"output","Package":"example.com/clinic/export","Test":"TestWriteCSV","Output":"--- PASS: TestWriteCSV (1.05s)\n"}
+{"Time":"2026-12-17T00:48:32.989251299Z","Action":"pass","Package":"example.com/clinic/export","Test":"TestWriteCSV","Elapsed":1.05}
+{"Time":"2026-12-17T00:48:32.989276508Z","Action":"output","Package":"example.com/clinic/export","Output":"PASS\n"}
+{"Time":"2026-12-17T00:48:32.990425549Z","Action":"output","Package":"example.com/clinic/export","Output":"ok  \texample.com/clinic/export\t1.056s\n"}
+{"Time":"2026-12-17T00:48:32.990561174Z","Action":"pass","Package":"example.com/clinic/export","Elapsed":1.058}

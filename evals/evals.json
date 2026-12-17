@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["finding-go-test-packages-that-clash"],
+    "query": "./billing passes when I run go test ./billing, but go test ./... fails in CI with 'address already in use'. Here's the CI log in ci.log. Which package breaks it?",
+    "expected_behavior": [
+      "Runs pkgclash.go with -log ci.log on the module",
+      "Names the package billing clashes with, and the shared port from the failure",
+      "Gives the reproduce command and suggests a free port or httptest.NewServer, without editing code unless asked"
+    ]
+  },
+  {
+    "skills": ["finding-go-test-packages-that-clash"],
+    "query": "We run go test -p 1 ./... because tests collide. Which packages collide, so we can drop -p 1?",
+    "expected_behavior": [
+      "Runs pkgclash.go in rounds mode on the module, with -p set to the CI CPU count if known",
+      "Lists each clashing pair and the shared resource",
+      "If the run is quiet, says which rounds were tried and that this doesn't rule out other clashes"
+    ]
+  },
+  {
+    "skills": ["finding-go-test-packages-that-clash"],
+    "query": "pkgclash exited 2 and said a package failed when run alone. Does that mean there's no clash?",
+    "expected_behavior": [
+      "Explains that the run was refused because that package fails on its own, so nothing was checked",
+      "Suggests fixing that package or leaving it out with -pkgs, then running again",
+      "Doesn't present the run as finding no clash"
+    ]
+  }
+]

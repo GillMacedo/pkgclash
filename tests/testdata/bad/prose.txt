@@ -1,0 +1,2 @@
+The tests failed again in CI last night.
+billing and booking both seem broken, please look.

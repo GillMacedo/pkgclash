@@ -1,0 +1,28 @@
+=== RUN   TestLateFee
+--- PASS: TestLateFee (0.41s)
+=== RUN   TestCharge
+    billing_test.go:22: start gateway stub: listen tcp 127.0.0.1:47613: bind: address already in use
+--- FAIL: TestCharge (0.00s)
+FAIL
+FAIL	example.com/clinic/billing	0.416s
+=== RUN   TestReminderRetries
+--- PASS: TestReminderRetries (1.01s)
+PASS
+ok  	example.com/clinic/booking	1.016s
+=== RUN   TestWriteCSV
+--- PASS: TestWriteCSV (1.05s)
+PASS
+ok  	example.com/clinic/export	1.055s
+?   	example.com/clinic/money	[no test files]
+=== RUN   TestName
+--- PASS: TestName (0.31s)
+=== RUN   TestSave
+--- PASS: TestSave (0.00s)
+PASS
+ok  	example.com/clinic/patients	0.314s
+=== RUN   TestMonthly
+    reports_test.go:15: mkdir ../export-work: file exists
+--- FAIL: TestMonthly (0.40s)
+FAIL
+FAIL	example.com/clinic/reports	0.407s
+FAIL
